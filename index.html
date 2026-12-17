@@ -702,6 +702,163 @@
     .map-num.m-mcq { background: #1d4ed8; }
     .map-num.m-cheat { background: #0d9488; }
 
+    /* ================= NIGHT OF EXAM FLASHCARDS ================= */
+    .night-banner {
+      background: linear-gradient(135deg, #78350f 0%, #b45309 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 15px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(180, 83, 9, 0.22);
+      transition: transform 0.14s ease, box-shadow 0.15s ease;
+    }
+    .night-banner:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(180, 83, 9, 0.28); }
+    .night-banner:active { transform: scale(0.985); }
+    .night-kicker { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #fde68a; }
+    .night-title { font-size: 17px; font-weight: 800; margin-top: 2px; }
+    .night-sub { font-size: 12.5px; color: #fef3c7; margin-top: 2px; }
+    .night-cta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .night-count {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      font-weight: 800;
+      background: rgba(255,255,255,0.16);
+      padding: 6px 10px;
+      border-radius: 10px;
+    }
+    .night-btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      background: #ffffff;
+      color: #78350f;
+      border: none;
+      border-radius: 10px;
+      padding: 8px 14px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .fc-wrap {
+      padding: 16px 14px 96px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .fc-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 20px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+      min-height: 64vh;
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+      cursor: pointer;
+      user-select: none;
+      -webkit-user-select: none;
+      animation: fadeSlideIn 0.2s ease-out;
+    }
+    .fc-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 1px solid #f1f5f9;
+      padding-bottom: 10px;
+    }
+    .fc-lec-pill {
+      background: #0f2942;
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 4px 11px;
+      border-radius: 999px;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .fc-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      font-weight: 800;
+      color: #64748b;
+    }
+    .fc-front {
+      padding: 8px 0;
+    }
+    .fc-q-lbl {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b45309;
+      margin-bottom: 6px;
+    }
+    .fc-front-title {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.28;
+      color: #0f172a;
+    }
+    .fc-back {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-left: 5px solid #0d9488;
+      border-radius: 14px;
+      padding: 18px 20px;
+      animation: fadeSlideIn 0.18s ease-out;
+    }
+    .fc-back-lbl {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #0f766e;
+      margin-bottom: 10px;
+    }
+    .fc-points {
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: #0f172a;
+    }
+    .fc-points li strong { color: #0f2942; }
+    .fc-hint {
+      text-align: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #0f766e;
+      background: #f0fdfa;
+      border: 1px dashed #5eead4;
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .fc-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      color: #94a3b8;
+      border-top: 1px solid #f1f5f9;
+      padding-top: 10px;
+    }
+
     @media (max-width: 640px) {
       .pages-wrap { padding: 8px 8px 88px; }
       .page { padding: 14px; margin: 6px auto 12px; border-radius: 12px; min-height: 70vh; }
@@ -710,6 +867,9 @@
       .cover-title { font-size: 20px; }
       .bar-select { max-width: 165px; }
       .fab-dock { right: 10px; bottom: max(12px, env(safe-area-inset-bottom)); }
+      .fc-card { padding: 18px 16px; min-height: 60vh; }
+      .fc-front-title { font-size: 20px; }
+      .fc-points { font-size: 14.5px; gap: 9px; }
     }
   </style>
 </head>
@@ -738,6 +898,18 @@
         <button id="cacheAllBtn" class="btn-offline" type="button">Save All 26 Offline</button>
       </div>
     </header>
+
+    <div id="nightBanner" class="night-banner">
+      <div>
+        <div class="night-kicker">🌙 1-Day Final Revision • All 26 Lectures</div>
+        <div class="night-title">Night of Exam — Flash Cards</div>
+        <div class="night-sub">Only core numbers, cutoffs, drug doses &amp; traps — 1 card per page, zero extra fluff.</div>
+      </div>
+      <div class="night-cta">
+        <span id="nightProgressPill" class="night-count">0 / 200</span>
+        <button class="night-btn" type="button">Revise Now →</button>
+      </div>
+    </div>
 
     <div id="resumeCard" class="resume-card hidden">
       <div>
@@ -782,6 +954,30 @@
       <button id="fabPage" class="fab-page" type="button" title="Scroll to top">P 1/1</button>
       <button id="fabNext" class="fab-btn" type="button" title="Next page">›</button>
       <button id="fabToggleBar" class="fab-btn fab-toggle" type="button" title="Show/Hide top toolbar">▲</button>
+    </div>
+  </section>
+
+  <!-- NIGHT OF EXAM FLASHCARDS VIEW -->
+  <section id="nightView" class="hidden">
+    <header id="nightTopBar" class="top-bar">
+      <div class="bar-left">
+        <button id="nightHomeBtn" class="bar-btn btn-home" type="button">← Home</button>
+        <select id="nightFilter" class="bar-select" aria-label="Filter flashcards by lecture"></select>
+      </div>
+      <div class="bar-right">
+        <button id="nightShuffleBtn" class="bar-btn" type="button">Shuffle</button>
+        <button id="nightAutoBtn" class="bar-btn" type="button">Always Show</button>
+        <button id="nightHideBarBtn" class="bar-btn" type="button" title="Hide top toolbar">▲ Hide</button>
+      </div>
+    </header>
+
+    <main id="fcWrap" class="fc-wrap"></main>
+
+    <div id="nightFabDock" class="fab-dock" aria-label="Flashcard controls">
+      <button id="nightPrev" class="fab-btn" type="button" title="Previous card">‹</button>
+      <button id="nightCounter" class="fab-page" type="button" title="Flip card">C 1/200</button>
+      <button id="nightNext" class="fab-btn" type="button" title="Next card">›</button>
+      <button id="nightToggleBar" class="fab-btn fab-toggle" type="button" title="Show/Hide top toolbar">▲</button>
     </div>
   </section>
 
@@ -1219,6 +1415,194 @@
       }
     }, { passive: true });
 
+    // ================= NIGHT OF EXAM FLASHCARDS =================
+    const NIGHT_STORAGE = "photomemory_night_v1";
+    const nightView = document.getElementById("nightView");
+    const fcWrap = document.getElementById("fcWrap");
+    const nightFilter = document.getElementById("nightFilter");
+    const nightShuffleBtn = document.getElementById("nightShuffleBtn");
+    const nightAutoBtn = document.getElementById("nightAutoBtn");
+    const nightHideBarBtn = document.getElementById("nightHideBarBtn");
+    const nightPrev = document.getElementById("nightPrev");
+    const nightNext = document.getElementById("nightNext");
+    const nightCounter = document.getElementById("nightCounter");
+    const nightToggleBar = document.getElementById("nightToggleBar");
+
+    let nightAll = [];
+    let nightCards = [];
+    let nightIdx = 0;
+    let nightFlipped = false;
+    let nightAlwaysShow = false;
+    let nightSeen = new Set();
+    try {
+      const savedNight = JSON.parse(localStorage.getItem(NIGHT_STORAGE) || "[]");
+      if (Array.isArray(savedNight)) nightSeen = new Set(savedNight);
+    } catch (_) {}
+
+    function updateNightPill() {
+      document.getElementById("nightProgressPill").textContent = `${nightSeen.size} / 200`;
+    }
+
+    function saveNightSeen() {
+      try { localStorage.setItem(NIGHT_STORAGE, JSON.stringify(Array.from(nightSeen))); } catch (_) {}
+      updateNightPill();
+    }
+
+    function openNight() {
+      if (window.NIGHT_CARDS) {
+        initNight();
+        return;
+      }
+      const s = document.createElement("script");
+      s.src = "data/night.js";
+      s.onload = initNight;
+      document.body.appendChild(s);
+    }
+
+    function initNight() {
+      nightAll = window.NIGHT_CARDS || [];
+      const lecs = window.LECTURES_INDEX || [];
+      const opts = [`<option value="all">All 26 Lectures (${nightAll.length} Cards)</option>`];
+      lecs.forEach(l => {
+        const cnt = nightAll.filter(c => c.lecId === l.id).length;
+        opts.push(`<option value="${l.id}">Lec ${String(l.num).padStart(2, "0")} (${cnt} Cards)</option>`);
+      });
+      nightFilter.innerHTML = opts.join("");
+      nightCards = [...nightAll];
+      nightIdx = 0;
+      nightFlipped = nightAlwaysShow;
+      homeView.classList.add("hidden");
+      nightView.classList.remove("hidden");
+      renderNightCard();
+    }
+
+    function renderNightCard() {
+      if (!nightCards.length) return;
+      if (nightIdx < 0) nightIdx = 0;
+      if (nightIdx >= nightCards.length) nightIdx = nightCards.length - 1;
+      const c = nightCards[nightIdx];
+      const showBack = nightAlwaysShow || nightFlipped;
+
+      if (showBack && !nightSeen.has(c.id)) {
+        nightSeen.add(c.id);
+        saveNightSeen();
+      }
+
+      nightCounter.textContent = `C ${nightIdx + 1}/${nightCards.length}`;
+      nightPrev.disabled = nightIdx === 0;
+      nightNext.disabled = nightIdx === nightCards.length - 1;
+
+      const backHtml = showBack
+        ? `<div class="fc-back">
+             <div class="fc-back-lbl">Main Exam Data</div>
+             <ul class="fc-points">${c.points.map(pt => `<li>${pt}</li>`).join("")}</ul>
+           </div>`
+        : `<div class="fc-hint">👆 Tap anywhere on card to reveal</div>`;
+
+      fcWrap.innerHTML = `
+        <div id="fcCard" class="fc-card">
+          <div>
+            <div class="fc-meta">
+              <span class="fc-lec-pill">Lec ${String(c.lecNum).padStart(2, "0")} • ${esc(c.lecTitle)}</span>
+              <span class="fc-num">Card ${nightIdx + 1} / ${nightCards.length}</span>
+            </div>
+            <div class="fc-front">
+              <div class="fc-q-lbl">Topic / Recall Cue</div>
+              <div class="fc-front-title">${esc(c.front)}</div>
+            </div>
+          </div>
+          ${backHtml}
+          <div class="fc-foot">
+            <span>${showBack ? "Tap card to hide" : "Tap card to flip"}</span>
+            <span>Swipe ‹ › for prev / next</span>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("fcCard").addEventListener("click", () => {
+        if (nightAlwaysShow) return;
+        nightFlipped = !nightFlipped;
+        renderNightCard();
+      });
+    }
+
+    function nightGo(idx) {
+      nightIdx = idx;
+      nightFlipped = nightAlwaysShow;
+      renderNightCard();
+      window.scrollTo({ top: 0, behavior: "auto" });
+    }
+
+    function toggleNightBar() {
+      const hidden = document.body.classList.toggle("bar-hidden");
+      nightToggleBar.textContent = hidden ? "▼" : "▲";
+      nightToggleBar.title = hidden ? "Show top toolbar" : "Hide top toolbar";
+    }
+
+    document.getElementById("nightBanner").addEventListener("click", openNight);
+    document.getElementById("nightHomeBtn").addEventListener("click", () => {
+      document.body.classList.remove("bar-hidden");
+      nightToggleBar.textContent = "▲";
+      nightView.classList.add("hidden");
+      homeView.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "auto" });
+      renderHome();
+    });
+    nightFilter.addEventListener("change", (e) => {
+      const val = e.target.value;
+      nightCards = val === "all" ? [...nightAll] : nightAll.filter(c => c.lecId === val);
+      nightGo(0);
+    });
+    nightShuffleBtn.addEventListener("click", () => {
+      for (let i = nightCards.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [nightCards[i], nightCards[j]] = [nightCards[j], nightCards[i]];
+      }
+      nightGo(0);
+    });
+    nightAutoBtn.addEventListener("click", () => {
+      nightAlwaysShow = !nightAlwaysShow;
+      nightAutoBtn.classList.toggle("active-mode", nightAlwaysShow);
+      nightFlipped = nightAlwaysShow;
+      renderNightCard();
+    });
+    nightHideBarBtn.addEventListener("click", toggleNightBar);
+    nightToggleBar.addEventListener("click", toggleNightBar);
+    nightPrev.addEventListener("click", () => nightGo(nightIdx - 1));
+    nightNext.addEventListener("click", () => nightGo(nightIdx + 1));
+    nightCounter.addEventListener("click", () => {
+      if (!nightAlwaysShow) {
+        nightFlipped = !nightFlipped;
+        renderNightCard();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (nightView.classList.contains("hidden")) return;
+      if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+      if (e.key === "ArrowRight") { e.preventDefault(); nightGo(nightIdx + 1); }
+      if (e.key === "ArrowLeft") { e.preventDefault(); nightGo(nightIdx - 1); }
+      if (e.code === "Space" || e.key === "Enter") {
+        e.preventDefault();
+        if (!nightAlwaysShow) { nightFlipped = !nightFlipped; renderNightCard(); }
+      }
+    });
+
+    let nTouchX = 0, nTouchY = 0;
+    fcWrap.addEventListener("touchstart", (e) => {
+      if (e.touches.length === 1) { nTouchX = e.touches[0].clientX; nTouchY = e.touches[0].clientY; }
+    }, { passive: true });
+    fcWrap.addEventListener("touchend", (e) => {
+      if (e.changedTouches.length !== 1) return;
+      const dx = e.changedTouches[0].clientX - nTouchX;
+      const dy = e.changedTouches[0].clientY - nTouchY;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+        if (dx < 0) nightGo(nightIdx + 1);
+        else nightGo(nightIdx - 1);
+      }
+    }, { passive: true });
+
+    updateNightPill();
     renderHome();
   </script>
 </body>

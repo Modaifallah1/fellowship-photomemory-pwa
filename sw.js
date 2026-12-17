@@ -1,4 +1,4 @@
-const CACHE_NAME = 'photomemory-v1';
+const CACHE_NAME = 'photomemory-v2';
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -14,6 +14,7 @@ const ALL_OFFLINE_ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./data/index.js",
+  "./data/night.js",
   "./data/lec01.js",
   "./data/lec02.js",
   "./data/lec03.js",
